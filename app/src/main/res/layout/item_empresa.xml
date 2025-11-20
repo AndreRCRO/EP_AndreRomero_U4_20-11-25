@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tvNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nombre de la Empresa"
+        android:textStyle="bold"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tvTelefono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Telefono"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tvDomicilio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Domicilio"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tvObs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Observaciones"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tvContacto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Contacto"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tvAbreviatura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abreviatura"
+        android:padding="8dp"/>
+</LinearLayout>
